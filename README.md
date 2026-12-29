@@ -1,3 +1,5 @@
+<img src="./.github/banner.svg" width="100%" alt="HyperStream: a pulsar with three moons that light in turn">
+
 # ⚡ HyperStream: High-Performance Task Engine
 
 A multi-threaded, load-balanced task scheduling engine built entirely in **Dart**. 
